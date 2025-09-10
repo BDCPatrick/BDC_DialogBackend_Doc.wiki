@@ -1,7 +1,5 @@
 Welcome to the BDC_DialogBackend_Doc wiki!
 
-Welcome to the BDC_DialogBackend_Doc wiki
-
 This Wiki is under Construction, you can track the progress, if you want.
 
 * [1. What is the Dialog Backend?](#what-is-the-dialog-backend)
