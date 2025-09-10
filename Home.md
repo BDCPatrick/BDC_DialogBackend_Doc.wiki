@@ -25,6 +25,6 @@ This Wiki is under Construction, you can track the progress, if you want.
   * [2.3.1 Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.3.1-Actor-Component)
 * III. Binding UI
   * [3.1 A simple Dialog Widget](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.1-A-simple-Dialog-Widget)
-  * [3.1 Options](#options)
+  * [3.1 Options](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.1-Options)
 * IV. The Subsystem
   * [4.1 Starting a Dialog](#starting-a-dialog)
