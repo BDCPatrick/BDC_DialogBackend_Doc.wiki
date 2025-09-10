@@ -1,11 +1,11 @@
-* [1. What is the Dialog Backend?](#what-is-the-dialog-backend)
-  * [1.1 Overview](#overview)
-  * [1.2 How to Install](#how-to-install)
-  * [1.3 Content Overview](#content-overview)
-* [2. Setting up](#setting-up)
-  * [2.1.1 Creating a DialogDataAsset](#creating-a-dialogdataasset)
-  * [2.1.2 The DDA](#the-dda)
-  * [2.1.3 The Graph](#the-graph)
+* I. What is the Dialog Backend?
+  * [1.1 Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.1-Overview)
+  * [1.2 How to Install](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.2-How-to-Install)
+  * [1.3 Content Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.3-Content-Overview)
+* II. Setting up
+  * [2.1.1 Creating a DialogDataAsset](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.1-Creating-a-DialogDataAsset)
+  * [2.1.2 The DDA](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.2-The-DDA)
+  * [2.1.3 The Graph](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3-The-Graph)
   * [2.1.3.1 Node: Message](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.1-Node:-Message)
   * [2.1.3.2 Node: Option](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.2-Node:-Option)
   * [2.1.3.3 Node: Branch](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.3-Node:-Branch)
@@ -16,11 +16,20 @@
   * [2.1.3.8 Node: End/Continue](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.8-Node:-End-Continue)
   * [2.1.3.9 Comments](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Comments)
   * [2.1.3.10 Hotkeys Collection](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Hotkeys-Collection)
-  * [2.1.4 The Details](#the-details)
-  * [2.2.1 PlayerState Manager](#playerstate-manager)
-  * [2.3.1 Actor Component](#actor-component)
-* [3. Binding UI](#binding-ui)
-  * [3.1 A simple Dialog Widget](#a-simple-dialog-widget)
-  * [3.1 Options](#options)
-* [4. The Subsystem](#the-subsystem)
-  * [4.1 Starting a Dialog](#starting-a-dialog)
+  * [2.1.4 The Details](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.4-The-Details)
+  * [2.2.1 PlayerState Manager](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.2.1-PlayerState-Manager)
+  * [2.3.1 Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.3.1-Actor-Component)
+* III. Binding UI
+  * [3.1 A simple Dialog Widget](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.1-A-simple-Dialog-Widget)
+* IV. The Subsystem
+  * [4.1 Starting a Dialog](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.1-Starting-a-Dialog)
+  * 4.2 When a Dialog Ends
+  * 4.3 Listing Options
+  * 4.4 Selecting an Option
+* V. The Components
+  * 5.1 Backend Actor Component
+  * 5.1 Backend Manager Component
+* VI. Dispatchers
+  * 6.1 Dispatchers of the Actor Component
+  * 6.2 Dispatchers of the Manager Component
+  * 6.3 Dispatchers of the Subsystem
