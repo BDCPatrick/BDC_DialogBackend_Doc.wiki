@@ -2,7 +2,7 @@ Welcome to the BDC_DialogBackend_Doc wiki!
 
 This Wiki is under Construction, you can track the progress, if you want.
 
-* [1. What is the Dialog Backend?](#what-is-the-dialog-backend)
+* [1. What is the Dialog Backend?](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.-What-is-the-Dialog-Backend%3F)
   * [1.1 Overview](#overview)
   * [1.2 How to Install](#how-to-install)
   * [1.3 Content Overview](#content-overview)
