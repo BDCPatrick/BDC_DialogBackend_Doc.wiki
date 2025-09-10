@@ -22,7 +22,7 @@ This Wiki is under Construction, you can track the progress, if you want.
   * [2.1.3.10 Hotkeys Collection](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Hotkeys-Collection)
   * [2.1.4 The Details](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.4-The-Details)
   * [2.2.1 PlayerState Manager](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.2.1-PlayerState-Manager)
-  * [2.3.1 Actor Component](#actor-component)
+  * [2.3.1 Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.3.1-Actor-Component)
 * III. Binding UI
   * [3.1 A simple Dialog Widget](#a-simple-dialog-widget)
   * [3.1 Options](#options)
