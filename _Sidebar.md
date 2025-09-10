@@ -23,13 +23,13 @@
   * [3.1 A simple Dialog Widget](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.1-A-simple-Dialog-Widget)
 * IV. The Subsystem
   * [4.1 Starting a Dialog](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.1-Starting-a-Dialog)
-  * 4.2 When a Dialog Ends
-  * 4.3 Listing Options
-  * 4.4 Selecting an Option
+  * [4.2 When a Dialog Ends](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.2-When-a-Dialog-Ends)
+  * [4.3 Listing Options](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.3-Listing-Options)
+  * [4.4 Selecting an Option](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.4-Selecting-an-Option)
 * V. The Components
-  * 5.1 Backend Actor Component
-  * 5.1 Backend Manager Component
+  * [5.1 Backend Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.1-Backend-Actor-Component)
+  * [5.2 Backend Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.2-Backend-Manager-Component)
 * VI. Dispatchers
-  * 6.1 Dispatchers of the Actor Component
-  * 6.2 Dispatchers of the Manager Component
-  * 6.3 Dispatchers of the Subsystem
+  * [6.1 Dispatchers of the Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.1-Dispatchers-of-the-Actor-Component)
+  * [6.2 Dispatchers of the Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.2-Dispatchers-of-the-Manager-Component)
+  * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)
