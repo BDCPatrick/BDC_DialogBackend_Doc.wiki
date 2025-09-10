@@ -4,7 +4,7 @@ This Wiki is under Construction, you can track the progress, if you want.
 
 * [1. What is the Dialog Backend?](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.-What-is-the-Dialog-Backend%3F)
   * [1.1 Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.1-Overview)
-  * [1.2 How to Install](#how-to-install)
+  * [1.2 How to Install](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.2-How-to-Install)
   * [1.3 Content Overview](#content-overview)
 * [2. Setting up](#setting-up)
   * [2.1.1 Creating a DialogDataAsset](#creating-a-dialogdataasset)
