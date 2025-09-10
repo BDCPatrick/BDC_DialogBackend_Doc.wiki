@@ -13,7 +13,7 @@
   * [2.1.3.5 Node: Beacon](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.5-Node:-Beacon)
   * [2.1.3.6 Node: Delay](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.6-Node:-Delay)
   * [2.1.3.7 Node: Jumper](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.7-Node:-Jumper)
-  * [2.1.3.8 Node: End/Continue](#the-graph)
+  * [2.1.3.8 Node: End/Continue](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.8-Node:-End-Continue)
   * [2.1.3.9 Comments](#the-graph)
   * [2.1.3.10 Hotkeys Collection](#the-graph)
   * [2.1.4 The Details](#the-details)
