@@ -2,6 +2,7 @@
   * [1.1 Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.1-Overview)
   * [1.2 How to Install](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.2-How-to-Install)
   * [1.3 Content Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.3-Content-Overview)
+  * [1.4 Project Settings](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.4-Project-Settings)
 * II. Setting up
   * [2.1.1 Creating a DialogDataAsset](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.1-Creating-a-DialogDataAsset)
   * [2.1.2 The DDA](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.2-The-DDA)
@@ -26,6 +27,7 @@
   * [4.2 When a Dialog Ends](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.2-When-a-Dialog-Ends)
   * [4.3 Listing Options](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.3-Listing-Options)
   * [4.4 Selecting an Option](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.4-Selecting-an-Option)
+  * [4.5 Global Values](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.5-Global-Values)
 * V. The Components
   * [5.1 Backend Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.1-Backend-Actor-Component)
   * [5.2 Backend Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.2-Backend-Manager-Component)
