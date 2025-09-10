@@ -30,3 +30,10 @@ This Wiki is under Construction, you can track the progress, if you want.
   * 4.2 When a Dialog Ends
   * 4.3 Listing Options
   * 4.4 Selecting an Option
+* V. The Components
+  * 5.1 Backend Actor Component
+  * 5.1 Backend Manager Component
+* VI. Dispatchers
+  * 6.1 Dispatchers of the Actor Component
+  * 6.2 Dispatchers of the Manager Component
+  * 6.3 Dispatchers of the Subsystem
