@@ -8,7 +8,7 @@ This Wiki is under Construction, you can track the progress, if you want.
   * [1.3 Content Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.3-Content-Overview)
 * II. Setting up
   * [2.1.1 Creating a DialogDataAsset](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.1-Creating-a-DialogDataAsset)
-  * [2.1.2 The DDA](#the-dda)
+  * [2.1.2 The DDA](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.2-The-DDA)
   * [2.1.3 The Graph](#the-graph)
   * [2.1.3.1 Node: Message](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.1-Node:-Message)
   * [2.1.3.2 Node: Option](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.2-Node:-Option)
