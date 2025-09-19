@@ -35,3 +35,5 @@
   * [6.1 Dispatchers of the Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.1-Dispatchers-of-the-Actor-Component)
   * [6.2 Dispatchers of the Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.2-Dispatchers-of-the-Manager-Component)
   * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)
+* VII. Others
+  * [7.1 MetaData List](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-MetaData-List)
