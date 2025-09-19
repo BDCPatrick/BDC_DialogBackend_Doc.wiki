@@ -1,4 +1,5 @@
 Welcome to the BDC_DialogBackend_Doc wiki!
+<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="Message Node">
 
 This Wiki is under Construction, you can track the progress, if you want.
 
