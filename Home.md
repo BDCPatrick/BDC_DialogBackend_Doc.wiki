@@ -1,5 +1,6 @@
-Welcome to the BDC_DialogBackend_Doc wiki!
-<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="Message Node">
+<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/BDC_DialogBackend_Thumb.png" alt="Thumbnail"><br>
+Welcome to the BDC_DialogBackend_Doc wiki!<br>
+<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="Message Node"><br>
 
 This Wiki is under Construction, you can track the progress, if you want.
 
