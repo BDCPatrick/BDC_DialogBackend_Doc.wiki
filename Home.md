@@ -2,7 +2,11 @@
 Welcome to the BDC_DialogBackend_Doc wiki!<br>
 <img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="Message Node"><br>
 
-This Wiki is under Construction, you can track the progress, if you want.
+***
+
+# **This Wiki is under Construction, you can track the progress, if you want and checkout the following pages (not all have content yet).**
+
+***
 
 * I. What is the Dialog Backend?
   * [1.1 Overview](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.1-Overview)
