@@ -47,11 +47,7 @@
   * `<emj name>`
   * Replaced by the emoji-decorator tag.
   * Only useful when using RichText
-* Color >> "Col"
-  * `<color "#ffffff">`
-  * Replaced by the color-decorator tag.
-  * Only useful when using RichText
 * Text >> "Txt"
-  * `<txt [bold] [italic] [justification]>`
+  * `<txt [bold] [italic] [hex-color] [justification]>`
   * Replaced by the text-decorator tag.
   * Only useful when using RichText
