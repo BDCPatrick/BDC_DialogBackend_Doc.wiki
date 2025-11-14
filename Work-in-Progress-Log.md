@@ -1,5 +1,5 @@
 ## Missing images in the Wiki:
-<code>2.1.3.1 Node: Message
+<code>2.1.3.1 Node: Message<br>
    Update of Message Details
 2.1.3.2 Node: Option
    Update of Option Details
