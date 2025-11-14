@@ -41,12 +41,12 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
 * V. The Components
   * [5.1 Backend Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.1-Backend-Actor-Component)
   * [5.2 Backend Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.2-Backend-Manager-Component)
-* VI. Dispatchers<br>
-  * [6.1 Dispatchers of the Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.1-Dispatchers-of-the-Actor-Component)<br>
-  * [6.2 Dispatchers of the Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.2-Dispatchers-of-the-Manager-Component)<br>
-  * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)<br>
-* VII. Others<br>
-  * [7.1 MetaData List](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-MetaData-List)<br>
+* VI. Dispatchers
+  * [6.1 Dispatchers of the Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.1-Dispatchers-of-the-Actor-Component)
+  * [6.2 Dispatchers of the Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.2-Dispatchers-of-the-Manager-Component)
+  * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)
+* VII. Others
+  * [7.1 MetaData List](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-MetaData-List)
 
-* WiP<br>
+* WiP
   * [Work in Progress Log](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Work-in-Progress-Log)
