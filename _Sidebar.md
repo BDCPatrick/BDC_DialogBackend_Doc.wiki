@@ -37,6 +37,5 @@
   * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)
 * VII. Others
   * [7.1 MetaData List](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-MetaData-List)
-
 * WiP
   * [Work in Progress Log](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Work-in-Progress-Log)
