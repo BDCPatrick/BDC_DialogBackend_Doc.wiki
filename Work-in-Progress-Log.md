@@ -1,5 +1,5 @@
 ## Missing images in the Wiki:
-<code>2.1.3.1 Node: Message<br>
+2.1.3.1 Node: Message<br>
    Update of Message Details<br>
 2.1.3.2 Node: Option<br>
    Update of Option Details<br>
@@ -27,4 +27,4 @@
 4.5 Global Values<br>
    [Image of Setter and Getter]<br>
    [Image of ConvertGlobalValue]<br>
-</code><br>
+<br>
