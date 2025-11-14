@@ -49,5 +49,7 @@
   * Only useful when using RichText
 * Text >> "Txt"
   * `<txt [bold] [italic] [hex-color] [size]></>`
+  * Example: `<txt bold 24px #ff005f>Hello World!</>`
+  * `[]` Parameters are optional and can be mixed!
   * Replaced by the text-decorator tag.
   * Only useful when using RichText
