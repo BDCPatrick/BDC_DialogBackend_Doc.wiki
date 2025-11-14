@@ -51,3 +51,7 @@
   * `<color "#ffffff">`
   * Replaced by the color-decorator tag.
   * Only useful when using RichText
+* Text >> "Txt"
+  * `<txt [bold] [italic] [justification]>`
+  * Replaced by the text-decorator tag.
+  * Only useful when using RichText
