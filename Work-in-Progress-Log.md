@@ -35,7 +35,7 @@
 
 ## Missing Text Commands:
 * Name >> "Nam"
-  * <code><name tag></code>
+  * `<name tag>`
   * Replaced by the Name of a Participant (stored in Participant Actor Component)
 * NodeID >> "Nod"
   * <code><node></code>
