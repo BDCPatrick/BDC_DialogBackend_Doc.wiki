@@ -30,6 +30,7 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
   * [2.1.4 The Details](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.4-The-Details)
 * III. Binding UI
   * [3.1 A simple Dialog Widget](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.1-A-simple-Dialog-Widget)
+  * [3.2 A Bubble Dialog](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.2-A-Bubble-Dialog)
 * IV. The Subsystem
   * [4.1 Starting a Dialog](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.1-Starting-a-Dialog)
   * [4.2 When a Dialog Ends](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.2-When-a-Dialog-Ends)
