@@ -38,16 +38,16 @@
   * `<name tag>`
   * Replaced by the Name of a Participant (stored in Participant Actor Component)
 * NodeID >> "Nod"
-  * <code><node></code>
+  * `<node>`
   * Replaced by the NodeID of the current Message/Option
 * Player >> "Pla"
-  * <code><player></code>
+  * `<player>`
   * Replaced by the Player's Name (stored in Participant Actor Component)
 * Emote >> "Emj"
-  * <code><emj name></code>
+  * `<emj name>`
   * Replaced by the emoji-decorator tag.
   * Only useful when using RichText
 * Color >> "Col"
-  * <code><color "#ffffff"></code>
+  * `<color "#ffffff">`
   * Replaced by the color-decorator tag.
   * Only useful when using RichText
