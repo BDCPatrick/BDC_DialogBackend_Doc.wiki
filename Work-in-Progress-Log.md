@@ -1,3 +1,7 @@
+## Unfinished Pages:
+* [3.2 A Bubble Dialog](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.2-A-Bubble-Dialog)<br>
+
+<br>
 ## Missing images in the Wiki:
 * 2.1.3.1 Node: Message<br>
   * Update of Message Details<br>
