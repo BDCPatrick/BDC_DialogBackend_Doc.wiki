@@ -48,6 +48,6 @@
   * Replaced by the emoji-decorator tag.
   * Only useful when using RichText
 * Text >> "Txt"
-  * `<txt [bold] [italic] [hex-color] [justification]>`
+  * `<txt [bold] [italic] [hex-color] [justification]></>`
   * Replaced by the text-decorator tag.
   * Only useful when using RichText
