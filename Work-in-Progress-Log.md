@@ -32,24 +32,3 @@
   * [Image of Setter and Getter]<br>
   * [Image of ConvertGlobalValue]<br>
 <br>
-
-## Missing Text Commands:
-* Name >> "Nam"
-  * `<name tag>`
-  * Replaced by the Name of a Participant (stored in Participant Actor Component)
-* NodeID >> "Nod"
-  * `<node>`
-  * Replaced by the NodeID of the current Message/Option
-* Player >> "Pla"
-  * `<player>`
-  * Replaced by the Player's Name (stored in Participant Actor Component)
-* Emote >> "Emj"
-  * `<emj name>`
-  * Replaced by the emoji-decorator tag.
-  * Only useful when using RichText
-* Text >> "Txt"
-  * `<txt [bold] [italic] [hex-color] [size]></>`
-  * Example: `<txt bold 24px #ff005f>Hello World!</>`
-  * `[]` Parameters are optional and can be mixed!
-  * Replaced by the text-decorator tag.
-  * Only useful when using RichText
