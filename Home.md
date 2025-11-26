@@ -46,6 +46,6 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
   * [6.2 Dispatchers of the Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.2-Dispatchers-of-the-Manager-Component)
   * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)
 * VII. Others
-  * [7.1 MetaData List](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-MetaData-List)
+  * [7.1 Decorators and tags](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-Decorators-and-Tags)
 * WiP
   * [Work in Progress Log](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Work-in-Progress-Log)
