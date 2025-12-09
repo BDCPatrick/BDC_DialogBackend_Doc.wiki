@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/BDC_DialogBackend_Thumb.png" alt="Thumbnail"><br>
 Welcome to the BDC_DialogBackend_Doc wiki!<br>
-<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="Message Node"><br>
+<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="DialogBackend_Thumbnail"><br>
 
 ***
 
