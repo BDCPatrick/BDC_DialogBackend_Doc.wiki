@@ -28,7 +28,6 @@
   * [4.3 Listing Options](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.3-Listing-Options)
   * [4.4 Selecting an Option](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.4-Selecting-an-Option)
   * [4.5 Global Values](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.5-Global-Values)
-  * [4.6 Useful Functions ](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.6-Useful-Functions)
 * V. The Components
   * [5.1 Backend Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.1-Backend-Actor-Component)
   * [5.2 Backend Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/5.2-Backend-Manager-Component)
