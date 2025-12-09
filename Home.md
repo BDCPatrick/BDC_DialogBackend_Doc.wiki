@@ -46,5 +46,7 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
   * [6.1 Dispatchers of the Actor Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.1-Dispatchers-of-the-Actor-Component)
   * [6.2 Dispatchers of the Manager Component](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.2-Dispatchers-of-the-Manager-Component)
   * [6.3 Dispatchers of the Subsystem](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.3-Dispatchers-of-the-Subsystem)
+  * [6.4 The Libraries](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.4-The-Libraries)
+  * [6.5 The Interface](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.5-The-Interface)
 * VII. Others
   * [7.1 Decorators and tags](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-Decorators-and-Tags)
