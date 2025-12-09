@@ -28,6 +28,7 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
   * [2.1.3.9 Comments](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Comments)
   * [2.1.3.10 Hotkeys Collection](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Hotkeys-Collection)
   * [2.1.4 The Details](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.4-The-Details)
+  * [2.1.5 Advanced Text Editor](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.5-Advanced-Text-Editor)
 * III. Binding UI
   * [3.1 A simple Dialog Widget](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.1-A-simple-Dialog-Widget)
   * [3.2 A Bubble Dialog](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/3.2-A-Bubble-Dialog)
