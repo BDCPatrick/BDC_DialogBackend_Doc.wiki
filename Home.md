@@ -27,7 +27,6 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
 </li>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.2-How-to-Install"><strong>1.2 How to Install</strong></a>
 <ul>
-<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.2-How-to-Install#%EF%B8%8F-important-note">⚠️ Important Note</a></li>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/1.2-How-to-Install#installation-steps">Installation Steps</a></li>
 </ul>
 </li>
