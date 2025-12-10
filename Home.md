@@ -4,7 +4,7 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
 
 ***
 
-# **This Wiki is under Construction, you can track the progress, if you want and checkout the following pages (not all have content yet).**
+# **Wiki Version: V 1.0**
 
 ***
 
