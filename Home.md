@@ -49,3 +49,4 @@ Welcome to the BDC_DialogBackend_Doc wiki!<br>
   * [6.5 The Interface](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/6.5-The-Interface)
 * VII. Others
   * [7.1 Decorators and tags](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.1-Decorators-and-Tags)
+  * [7.2 Localization](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.2-Localization)
