@@ -6,7 +6,7 @@
   <hr>
   <h1>Tutorial Video (click the image to open)</h1>
 
-  <a href="https://www.youtube.com/watch?v=gc0_DC9Y0Pk">
+  <a href="https://www.youtube.com/watch?v=gc0_DC9Y0Pk" target="_blank">
     <img src="https://img.youtube.com/vi/gc0_DC9Y0Pk/maxresdefault.jpg" alt="YouTube Video">
   </a>
 
