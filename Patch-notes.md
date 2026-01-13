@@ -1,0 +1,7 @@
+# Patch notes
+## 13.01.2026 – Beta-Version 0.9
+* Fixed message processing for options, which should be used as messages after selecting.
+* Beacons and Events now also return the Options-Array in all events and bindings.
+* Fixed problem with `EnsureBDCDecorators` not updating the text marshaller.
+* Removed duplicated `StartDialog` from the Blueprint Context.
+* `StartDialog` now also unpauses previously paused Bubble Dialog of participants.
