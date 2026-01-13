@@ -1,13 +1,25 @@
-<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/BDC_DialogBackend_Thumb.png" alt="Thumbnail"><br>
-Welcome to the BDC_DialogBackend_Doc wiki!<br>
-<img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="DialogBackend_Thumbnail"><br>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/BDC_DialogBackend_Thumb.png" alt="Thumbnail">
+  <br><br>
+  Welcome to the BDC_DialogBackend_Doc wiki!
+  <br>
+  <hr>
+  <h1>Tutorial Video (click the image to open)</h1>
 
-***
+  <a href="https://www.youtube.com/watch?v=gc0_DC9Y0Pk">
+    <img src="https://img.youtube.com/vi/gc0_DC9Y0Pk/maxresdefault.jpg" alt="YouTube Video">
+  </a>
+
+  <hr>
+</div>
 
 # **Wiki Version: V 1.0**
 
 ***
 
+<div align="center">
+ <img src="https://raw.githubusercontent.com/BDCPatrick/BDC_DialogBackend_Doc/main/Images/Image_BDC_DialogBackend.png" alt="DialogBackend_Thumbnail">
+</div>
 <h1>Documentation Index</h1>
 
 <details open>
