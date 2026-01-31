@@ -333,8 +333,7 @@
 </li>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.3-Checking-open-Ends"><strong>7.3 Checking open Ends</strong></a>
 <ul>
-<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.2-Localization#export-to-localization">Export to Localization</a></li>
-<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.2-Localization#unlink-from-localization">Unlink from Localization</a></li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/7.3-Checking-open-Ends#check-dialog-chains">Check Dialog chains</a></li>
 </ul>
 </li>
 </ul>
