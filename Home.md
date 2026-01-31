@@ -156,6 +156,13 @@
 </li>
 </ul>
 </li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch">2.1.3.9 Node: Switch</a>
+<ul>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch#in--and-outputs">In- and Outputs</a></li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch#details">Details</a></li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch#notes">Notes</a></li>
+</ul>
+</li>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Comments"><strong>2.1.3.9 Comments</strong></a>
 <ul>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Comments#comment-node">Comment Node</a></li>
