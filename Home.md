@@ -13,7 +13,7 @@
   <hr>
 </div>
 
-# **Wiki Version: V 1.0**
+# **Wiki Version: V 1.1**
 
 ***
 
