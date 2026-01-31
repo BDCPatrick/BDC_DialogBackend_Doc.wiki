@@ -130,6 +130,12 @@
 	<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.8-Node:-End-Continue#details-continue">Details</a></li>
 </ul>
 </li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch">Switch Node</a>
+<ul>
+	<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch#in--and-outputs-continue">In- and Outputs</a></li>
+	<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch#details-continue">Details</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
