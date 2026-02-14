@@ -253,6 +253,7 @@
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.5-Global-Values#int-to-float-and-string-conversion">Conversion</a></li>
 </ul>
 </li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.6-Typewriting-Function"><strong>4.6 Typewriting Function</strong></a>
 </ul>
 </td>
 </tr>
