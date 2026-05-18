@@ -42,34 +42,34 @@ ___
 
 ### IMPORTANT - READ CAREFULLY: By downloading, installing, or using the "BDC Dialog Backend" demo version ("Software"), you agree to be bound by the terms and conditions of this Disclaimer & License Agreement ("Agreement"). If you do not agree to these terms, do not use the Software.
 
-1. Ownership and Copyright
-1.1. The "BDC Dialog Backend" product, including this demo version, all associated files, assets, source code, and documentation, are the exclusive intellectual property of BDC_Patrick (also known as BlackDevilCreations or Patrick Wenzel) ("Licensor").
-1.2. This Software is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. You may not claim this Software or any part thereof as your own work.
+1. Ownership and Copyright<br>
+1.1. The "BDC Dialog Backend" product, including this demo version, all associated files, assets, source code, and documentation, are the exclusive intellectual property of BDC_Patrick (also known as BlackDevilCreations or Patrick Wenzel) ("Licensor").<br>
+1.2. This Software is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. You may not claim this Software or any part thereof as your own work.<br>
 
-2. License Grant and Restrictions (Demo Version)
-2.1. The Licensor grants you a non-exclusive, non-transferable, revocable license to use the demo version of the Software solely under the conditions set forth herein.
-2.2. Team Size Restriction: The use of this demo version for commercial or non-commercial game releases is strictly limited to development teams consisting of fewer than three (3) individuals. Development teams of three (3) or more individuals are strictly prohibited from using the demo version for any released project and must acquire a valid license for the Full Release version of the Software.
+2. License Grant and Restrictions (Demo Version)<br>
+2.1. The Licensor grants you a non-exclusive, non-transferable, revocable license to use the demo version of the Software solely under the conditions set forth herein.<br>
+2.2. Team Size Restriction: The use of this demo version for commercial or non-commercial game releases is strictly limited to development teams consisting of fewer than three (3) individuals. Development teams of three (3) or more individuals are strictly prohibited from using the demo version for any released project and must acquire a valid license for the Full Release version of the Software.<br>
 
-3. Prohibited Uses
-3.1. No Modification: You are strictly prohibited from modifying, altering, adapting, translating, reverse-engineering, decompiling, or disassembling the source code or any part of the Software.
-3.2. No Removal of Copyright Notices in the Headers and Definitions: You must not remove, obscure, or alter any copyright notices, trademarks, watermarks, or other proprietary rights notices affixed to or contained within the Software. Unauthorized removal is a violation of this Agreement and copyright law and will be prosecuted.
-3.3. No Resale or Redistribution: You are expressly prohibited from reselling, sublicensing, renting, leasing, distributing, or otherwise transferring the Software (or any portion thereof) as a standalone product or as part of another asset package or framework.
-3.4. No Marketing as Own Work: You may not market, advertise, or present the demo content, the Software, or any derivative works based primarily on the Software as your own original creation.
+3. Prohibited Uses<br>
+3.1. No Modification: You are strictly prohibited from modifying, altering, adapting, translating, reverse-engineering, decompiling, or disassembling the source code or any part of the Software.<br>
+3.2. No Removal of Copyright Notices in the Headers and Definitions: You must not remove, obscure, or alter any copyright notices, trademarks, watermarks, or other proprietary rights notices affixed to or contained within the Software. Unauthorized removal is a violation of this Agreement and copyright law and will be prosecuted.<br>
+3.3. No Resale or Redistribution: You are expressly prohibited from reselling, sublicensing, renting, leasing, distributing, or otherwise transferring the Software (or any portion thereof) as a standalone product or as part of another asset package or framework.<br>
+3.4. No Marketing as Own Work: You may not market, advertise, or present the demo content, the Software, or any derivative works based primarily on the Software as your own original creation.<br>
 
-4. Warranty Disclaimer
-4.1. The Software is provided "AS IS," without warranty of any kind. The Licensor disclaims all warranties, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
-4.2. The Licensor does not warrant that the functions contained in the Software will meet your requirements or that the operation of the Software will be uninterrupted or error-free.
+4. Warranty Disclaimer<br>
+4.1. The Software is provided "AS IS," without warranty of any kind. The Licensor disclaims all warranties, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, and non-infringement.<br>
+4.2. The Licensor does not warrant that the functions contained in the Software will meet your requirements or that the operation of the Software will be uninterrupted or error-free.<br>
 
-5. Limitation of Liability
-5.1. In no event shall the Licensor be liable for any special, incidental, indirect, or consequential damages whatsoever (including, without limitation, damages for loss of business profits, business interruption, loss of business information, or any other pecuniary loss) arising out of the use of or inability to use the Software, even if the Licensor has been advised of the possibility of such damages.
+5. Limitation of Liability<br>
+5.1. In no event shall the Licensor be liable for any special, incidental, indirect, or consequential damages whatsoever (including, without limitation, damages for loss of business profits, business interruption, loss of business information, or any other pecuniary loss) arising out of the use of or inability to use the Software, even if the Licensor has been advised of the possibility of such damages.<br>
 
-6. Termination
-6.1. This Agreement is effective until terminated. Your rights under this Agreement will terminate automatically without notice from the Licensor if you fail to comply with any term(s) of this Agreement. Upon termination, you must cease all use of the Software and destroy all copies, full or partial, of the Software.
+6. Termination<br>
+6.1. This Agreement is effective until terminated. Your rights under this Agreement will terminate automatically without notice from the Licensor if you fail to comply with any term(s) of this Agreement. Upon termination, you must cease all use of the Software and destroy all copies, full or partial, of the Software.<br>
 
-7. Legal Action
-7.1. Violation Consequences: Any violation of the terms set forth in this Agreement, particularly but not limited to the unauthorized modification of code, removal of copyrights, resale of the demo, or claiming the Software as your own work, will result in immediate termination of this license and will be pursued with civil and/or criminal legal action to the fullest extent permitted by law.
+7. Legal Action<br>
+7.1. Violation Consequences: Any violation of the terms set forth in this Agreement, particularly but not limited to the unauthorized modification of code, removal of copyrights, resale of the demo, or claiming the Software as your own work, will result in immediate termination of this license and will be pursued with civil and/or criminal legal action to the fullest extent permitted by law.<br>
 
-## By using this demo version, you acknowledge that you have read this agreement, understand it, and agree to be bound by its terms and conditions.
+## By using this demo version, you acknowledge that you have read this agreement, understand it, and agree to be bound by its terms and conditions.<br>
 
 ___
 
