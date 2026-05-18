@@ -14,7 +14,7 @@
 </div>
 
 # **Wiki Version: V 1.2**
-# New Demo available: https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Demo
+# New Demo available: [Demo Page](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Demo)
 
 ***
 
