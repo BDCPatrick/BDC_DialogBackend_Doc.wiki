@@ -368,3 +368,4 @@
 </details>
 
 # [Patch Notes](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Patch-notes)
+# Demo available: [Demo Page](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Demo)
