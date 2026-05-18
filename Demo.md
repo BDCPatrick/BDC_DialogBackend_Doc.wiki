@@ -8,7 +8,7 @@ The Demo features the whole base of the Dialog Backend, but is limited in some c
 ___
 
 # Limitations
-• The Demo does not contain the Jumper-, Switch-, Beacon- and Continue-Node. All other Nodes of the Graph are available and fully functional.<br>
+• The Demo does not contain the Jumper-, Switch-, Beacon- and Continue-Node. All other Nodes of Version 1.1 and earlier are available and fully functional.<br>
 • The Demo does not contain the Auto-Localization-link and de-link System.<br>
 • The Demo will stay at this version and won't get any Features On-Top.<br>
 • The Material based Decorators are not included in the Demo.<br>
