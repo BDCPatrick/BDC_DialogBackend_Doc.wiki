@@ -32,7 +32,7 @@ Yes. The whole global Value System is included (except the Beacon Node), so you 
 Of course! But, please be aware of the Disclaimer below.
 ## Will the Demo get any additional features in the Future?
 No!
-Even if the Plugin gets more features, the Demo will stay as it is now.
+Even if the Plugin gets more features, the Demo will stay as it is now (on state of Version 1.1).
 But it will be released for each major Engine Version.
 
 ___
