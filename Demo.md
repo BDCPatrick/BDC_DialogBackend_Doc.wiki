@@ -1,7 +1,8 @@
 # Demo Version
 ## Please read this page carefully, before doing further Steps with the Demo version!
 
-The Dialog Backend now has a Demo Version, available for free here: [Demo Archives](https://drive.google.com/drive/folders/1Zo-nNk_K5H2IaBX-Duv8EpAhv5rpfaRl?usp=sharing)
+The Dialog Backend now has a Demo Version, available for free here: [Demo Archives](https://drive.google.com/drive/folders/1Zo-nNk_K5H2IaBX-Duv8EpAhv5rpfaRl?usp=sharing)<br>
+⚠️ The Demo for 5.6 is only for testing purposes, since it is a downgrade from the 5.7 Release. The Full-Release is only available for 5.7 upwards. <br>
 
 The Demo features the whole base of the Dialog Backend, but is limited in some cases.
 
