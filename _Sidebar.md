@@ -139,6 +139,13 @@
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.9-Node:-Switch#notes">Notes</a></li>
 </ul>
 </li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Reroute">2.1.3.10 Node: Reroute</a>
+<ul>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Reroute#in--and-outputs">In- and Outputs</a></li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Reroute#details">Details</a></li>
+<li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.10-Reroute#notes">Notes</a></li>
+</ul>
+</li>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.99-Comments"><strong>2.1.3.99 Comments</strong></a>
 <ul>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/2.1.3.99-Comments#comment-node">Comment Node</a></li>
@@ -232,7 +239,6 @@
 </ul>
 </li>
 <li><a href="https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/4.6-Typewriting-Function"><strong>4.6 Typewriting Function</strong></a>
-<ul>
 </ul>
 </td>
 </tr>
@@ -345,5 +351,5 @@
 </table>
 </details>
 
-### [Patch Notes](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Patch-notes)
-### Demo available: [Demo Page](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Demo)
+# [Patch Notes](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Patch-notes)
+# Demo available: [Demo Page](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Demo)
