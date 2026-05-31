@@ -7,7 +7,7 @@
   <h1>Tutorial Videos (click the image to open Playlist)</h1>
 
   <a href="https://www.youtube.com/playlist?list=PL636jpes2dZHaFkFYBcOopdY1GjoqU_sZ" target="_blank">
-    <img src="https://img.youtube.com/vi/gc0_DC9Y0Pk/maxresdefault.jpg" alt="YouTube Video">
+    <img src="https://img.youtube.com/pl/PL636jpes2dZHaFkFYBcOopdY1GjoqU_sZ/maxresdefault.jpg" alt="YouTube Video">
   </a>
 
   <hr>
