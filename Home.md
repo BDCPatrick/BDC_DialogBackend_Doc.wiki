@@ -4,9 +4,9 @@
   Welcome to the BDC_DialogBackend_Doc wiki!
   <br>
   <hr>
-  <h1>Tutorial Video (click the image to open)</h1>
+  <h1>Tutorial Videos (click the image to open Playlist)</h1>
 
-  <a href="https://www.youtube.com/watch?v=gc0_DC9Y0Pk" target="_blank">
+  <a href="https://www.youtube.com/playlist?list=PL636jpes2dZHaFkFYBcOopdY1GjoqU_sZ" target="_blank">
     <img src="https://img.youtube.com/vi/gc0_DC9Y0Pk/maxresdefault.jpg" alt="YouTube Video">
   </a>
 
