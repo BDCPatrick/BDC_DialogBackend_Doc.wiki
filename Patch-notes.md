@@ -1,4 +1,4 @@
-## Version 1.2 - pending approval
+## 01.06.2026 - Version 1.2
 * Added Reroute-Node
 * Added Auto-Layout functionality
 * Added local search functionality
