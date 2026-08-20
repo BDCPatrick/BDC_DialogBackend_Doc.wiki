@@ -13,7 +13,7 @@
   <hr>
 </div>
 
-# **Wiki Version: V 1.2**
+# **Wiki Version: V 1.3**
 # New Demo available: [Demo Page](https://github.com/BDCPatrick/BDC_DialogBackend_Doc/wiki/Demo)
 
 ***
